@@ -1,0 +1,1583 @@
+{
+  "id": "2026-W51",
+  "title": "Week of Dec 14-20, 2026",
+  "version": "v2026.51",
+  "released": "2026-12-20",
+  "summary": [
+    "Lebanon: Hezbollah stages its biggest rally in Beirut, with at least one person killed by gunfire afterward; a rally against Israel's new government turns violent in Tel Aviv",
+    "US Congress overrides the president's Epstein files veto while a Senate procedural vote on the $1.15 trillion NDAA fails and the chamber confirms 100+ nominees before GOP control ends",
+    "UK PM Burnham publishes a 10-year plan to replace the House of Lords; Bank of England holds at 4% on a 5-4 vote as the ECB and Bank of Japan hike",
+    "Commerce Secretary Lutnick is questioned over Nvidia chips reaching China as Nvidia's board explains reinstating CEO Huang",
+    "Cyber-attack wave, parts of it described in reports as AI-assisted, hits Australian, US and Polish targets as Anthropic closes above a $2 trillion market cap",
+    "Ukraine says it struck the Crimean Bridge again ahead of three-day end-of-year ceasefires; Starship Flight 16 and Ariane 6 launches are scheduled"
+  ],
+  "sections": [
+    {
+      "category": "World & Conflict",
+      "changes": [
+        {
+          "type": "ISSUE",
+          "text": "Lebanon team: Hezbollah, an armed faction with its own raid party, stages its biggest anti-government rally yet near the admins' HQ in Beirut, with crowds put at over 70,000 by one outlet and 75,000 by another; its leader Naim Qassem rejects pressure to disarm and demands the expulsion of the US ambassador.",
+          "sources": [
+            "https://timesofindia.indiatimes.com/world/middle-east/expel-american-ambassador-over-70000-protest-in-lebanons-beirut-in-hezbollahs-biggest-anti-government-rally/articleshow/136897215.cms",
+            "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "LB"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "ISSUE",
+          "text": "Lebanon team: shots fired at Hezbollah supporters returning from the Beirut rally kill at least one person; the source does not say who fired.",
+          "sources": [
+            "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+          ],
+          "places": [
+            "LB"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Israel team: a rally against the new government turns violent in Tel Aviv, with Netanyahu supporters throwing rocks and fireworks and lighting fires on a highway; outlets count 29, 43 or more than 40 injured mods and 45 arrests, and new prime minister Gadi Eisenkot says his admins 'will not surrender' while Netanyahu says he will fight the new admins 'in the streets and everywhere'.",
+          "sources": [
+            "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+            "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+            "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+          ],
+          "places": [
+            "IL"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "ISSUE",
+          "text": "Israel server rallies: the Israel team's security minister accuses Netanyahu of 'inciting hatred' against mods, and the anti-government rally, described as the largest since Eisenkot took office, blocks a highway and lights bonfires while authorities warn against protest violence targeting other players.",
+          "sources": [
+            "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
+            "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+          ],
+          "places": [
+            "IL"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Israel team: Eisenkot says raid parties will stay entrenched in Gaza ahead of talks with the US team's president, while France's top negotiator Jean-Noel Barrot visits Jerusalem to seek a thaw, condemning settlement expansion as Foreign Minister Yair Lapid calls France's recognition of Palestine a 'mistake'.",
+          "sources": [
+            "https://www.aljazeera.com/news/2026/12/20/eisenkots-gaza-strategy-mixes-trump-diplomacy-with-renewed-war-threats?traffic_source=rss",
+            "https://www.france24.com/en/middle-east/20261220-french-foreign-minister-barrot-visits-israel-in-bid-to-reset-strained-ties",
+            "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv"
+          ],
+          "places": [
+            "IL",
+            "FR"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Gaza: Reuters reports Israel allegedly funds anti-Hamas militias, and NGOs say a fourth infant has died from severe cold, attributing risks to Israel's obstruction of humanitarian aid; the Israel team's admins' response is not in the sources.",
+          "sources": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+            "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss"
+          ],
+          "places": [
+            "PS",
+            "IL"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Gaza: Egypt, the US-led Board of Peace and a US-backed Palestinian administration sign a deal to train a new civilian police force, a step toward security arrangements to replace Hamas rule.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+          ],
+          "places": [
+            "PS",
+            "EG"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: State Department admins notify Congress of 13 arms sales totaling about $7.8bn to Israel, the UAE, El Salvador and Georgia, with nearly $7bn of it for Israel per the New York Times, and a top Democrat says he is 'outraged'.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+          ],
+          "places": [
+            "US-DC",
+            "IL",
+            "AE"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Ukraine PvP: Ukraine says it struck the Crimean Bridge again on Sunday, halting rail and road traffic, ahead of three-day US-brokered end-of-year ceasefires, after a similar strike on Friday; Pope Leo welcomes the ceasefire.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "https://www.france24.com/en/europe/20261220-ukraine-stages-new-attack-on-crimea-bridge",
+            "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+          ],
+          "places": [
+            "UA",
+            "RU"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "CHANGE",
+          "text": "Ukraine PvP: Russian strikes hit seven regions overnight, with 4 killed in Zaporizhzhia, per Zelenskyy, while a Ukraine-Russia prisoner exchange frees Ukrainian POWs this week.",
+          "sources": [
+            "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+            "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore"
+          ],
+          "places": [
+            "UA",
+            "RU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Ukraine team: security service charges a Russian-born 66-year-old who fled to Belarus over the Kyiv car bomb that killed a commander and three others; ex-army chief Valerii Zaluzhnyi resigns as UK ambassador after topping a poll as the Ukraine team's president's main rival.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+            "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+          ],
+          "places": [
+            "UA",
+            "RU",
+            "BY"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Europe server: Romania's president says Russia's raid party attacked three cargo ships in the Black Sea with drones; separately, Germany hosts an eight-nation summit for 'safe sea routes' through the Black Sea, Hormuz and Bab el-Mandeb.",
+          "sources": [
+            "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+            "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+          ],
+          "places": [
+            "EU",
+            "RO",
+            "RU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Serbia team: explosives factory blast toll reaches 16 (13 last week); the New York Times reports US intelligence blames Russia's military spy agency, while Serbian admins say no cause is ruled out and seek international help.",
+          "sources": [
+            "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+            "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "RS",
+            "RU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Iran team: blast near Tehran kills two in a suspected assassination, with the judiciary ordering an inquiry; separately, the Houthi faction strikes a gas company in Jeddah on the Saudi team, per the Saudi-led coalition.",
+          "sources": [
+            "https://www.aljazeera.com/news/2026/12/20/explosion-near-tehran-kills-two-in-suspected-assassination?traffic_source=rss",
+            "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html"
+          ],
+          "places": [
+            "IR",
+            "YE",
+            "SA"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Cuba team: President Diaz-Canel warns invaders would face 'hell on earth' amid reports of possible US military action; the Pope welcomes a Cuban prisoner release.",
+          "sources": [
+            "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+            "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
+          ],
+          "places": [
+            "CU",
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Caribbean server: US mods (military) strike a third suspected drug boat in three days, killing four, per US Southern Command.",
+          "sources": [
+            "https://thehill.com/policy/defense/6293173-us-military-strike-drug-boat/"
+          ],
+          "places": [
+            "CARIB",
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Sudan team: drone strike on a displacement-camp football field in Nyala kills 13 civilians, which a rights group blames on the army; the UK team's UN mission presses for release of a delayed UN report alleging the UAE armed factions in the PvP.",
+          "sources": [
+            "https://www.aljazeera.com/news/2026/12/20/drone-attack-in-sudan-kills-13-civilians-rights-group-says?traffic_source=rss",
+            "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war"
+          ],
+          "places": [
+            "SD",
+            "AE"
+          ],
+          "guilds": [
+            "UN"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "Jordan team: admins execute nine men including three over a deadly church shooting, the country's biggest mass execution in nearly a decade.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "JO"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "India team: coalmine explosion death toll reaches 42 as rescuers face toxic gases and trapped miners remain; separately, India and Pakistan summon diplomats over a border incident, with each side disputing the other's account.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+            "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine",
+            "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss"
+          ],
+          "places": [
+            "IN",
+            "PK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Bangladesh team: eight players killed in clashes involving supporters of ousted leader Sheikh Hasina ahead of her possible return; admins deploy thousands of security mods.",
+          "sources": [
+            "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths"
+          ],
+          "places": [
+            "BD"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Thailand team: over 100 players from Bangladesh and Myanmar, including members of the Rohingya minority per the source, found on an uninhabited island, with mods investigating human trafficking and the Al Jazeera report describing them as 'held for ransom'.",
+          "sources": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/20/rohingya-held-for-ransom-on-uninhabited-thai-island?traffic_source=rss",
+            "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island"
+          ],
+          "places": [
+            "TH",
+            "BD",
+            "MM"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "France team: two teenagers charged with terror offences over a suspected plot against targets including the France Unbowed party HQ and media outlets, per the interior minister; 73,000 players rally nationwide under 70,000 mods and banned demonstrations.",
+          "sources": [
+            "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+            "https://www.france24.com/en/france/20261220-french-interior-minister-nunez-says-foiled-terrorist-plot-targeted-political-figures-and-media-outlets",
+            "https://www.france24.com/en/73-000-people-rallied-across-france-amid-heavy-police-presence"
+          ],
+          "places": [
+            "FR"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Indian Ocean server: the Maldives team releases documents dating to the 16th century that it says support a historic claim to the Chagos Islands.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Asia server: China's admins warn the Japan team to 'stop crossing the line' on Taiwan ahead of a new Japan-Taiwan trade deal, after exchanges that began in November 2025.",
+          "sources": [
+            "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
+          ],
+          "places": [
+            "ASIA",
+            "CN",
+            "JP"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Niger team: admins' mass expulsion of players (the Mahamid community) displaces thousands across the Nigeria and Chad teams, leaving belonging and security questions open.",
+          "sources": [
+            "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
+          ],
+          "places": [
+            "NE",
+            "NG",
+            "TD"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "UN cross-server admins: outgoing Secretary-General Antonio Guterres says he is 'deeply troubled by the state of our world' in his farewell.",
+          "sources": [
+            "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+          ],
+          "places": [],
+          "guilds": [
+            "UN"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Politics & Elections",
+      "changes": [
+        {
+          "type": "CHANGE",
+          "text": "US team: the president's veto of the Epstein Files Transparency Act II, announced 20 minutes before it would have become law, is overridden by Congress, so the act takes effect; Speaker Mike Johnson says he backs 'full transparency' and the First Lady calls Rep. Thomas Massie's allegations 'lies'.",
+          "sources": [
+            "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+            "https://timesofindia.indiatimes.com/world/us/us-house-speaker-mike-johnson-backs-epstein-files-release-calls-for-full-transparency-after-trumps-veto/articleshow/136896423.cms"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "NERF",
+          "text": "US team: Senate procedural vote on a motion advancing the $1.15 trillion NDAA fails 56-42, which The Hill calls the bill's near-certain death this year; five Democrats voted in favor.",
+          "sources": [
+            "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/",
+            "https://thehill.com/homenews/senate/6293189-five-democrats-vote-gop-ndaa/",
+            "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: Senate wraps the 119th Congress by confirming more than 100 Trump nominees before Republicans lose control in January, dropping the Colombia ambassador pick and stalling a Saudi nomination.",
+          "sources": [
+            "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+            "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+            "https://www.aljazeera.com/news/2026/12/20/us-senate-scraps-trumps-colombia-ambassador-pick-stalls-saudi-nomination?traffic_source=rss"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "BUFF",
+          "text": "US team: Senate unanimously passes a resolution banning sexual relationships between senators and staff, proposed by Sens. Katie Britt and Adam Schiff.",
+          "sources": [
+            "https://thehill.com/homenews/senate/6293219-senate-bans-staff-relationships/"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: Commerce Secretary Howard Lutnick faces bipartisan questioning in Senate hearings over Nvidia chips reaching China, rejects blame and calls citations 'fake news', and the president says he defended himself well; Commerce then blacklists Megaspeed Indonesia and dozens of entities.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+            "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html"
+          ],
+          "places": [
+            "US-DC",
+            "CN"
+          ],
+          "guilds": [
+            "NVIDIA"
+          ],
+          "highlight": true
+        },
+        {
+          "type": "CHANGE",
+          "text": "UK team: PM Andy Burnham publishes a 10-year plan that would scrap the House of Lords for an indirectly elected 'Senate of the Nations and Regions', while No 10 says briefings against King Charles over the plan 'must stop' after an unnamed government source criticised the monarch and Conservatives called for an investigation; Buckingham Palace seeks assurances on details.",
+          "sources": [
+            "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+            "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "CHANGE",
+          "text": "UK team: Burnham's plan embeds AI across NHS, schools and councils, while the Guardian reports headroom to pay for it is limited and an ex-NatWest chair says growth plans need Heathrow expansion.",
+          "sources": [
+            "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+            "https://www.theguardian.com/politics/2026/dec/17/how-will-andy-burnham-pay-for-his-10-year-plan-for-britain",
+            "https://www.theguardian.com/business/2026/dec/16/burnham-growth-plan-implausible-without-heathrow-expansion-says-city-grandee"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "UK team: admins plan a 150 pound media licence to replace the TV licence from 2028, with a 100 pound tier still subject to consultation.",
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/17/uk-plans-150-bbc-fee-even-for-households-that-dont-watch/5317241"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: VP JD Vance is booed and heckled at Turning Point USA's AmericaFest and responds to a heckler, per BBC and Guardian.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: House Ethics Committee refers Rep. Cory Mills for a criminal investigation after a probe of his finances, travel and conduct with women.",
+          "sources": [
+            "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: the Justice Department is not pursuing a case against Fed governor Lisa Cook, ahead of her Monday hearing, per a report.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Philippines team: Vice President Sara Duterte is ousted by impeachment, reshaping the 2028 server vote.",
+          "sources": [
+            "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"
+          ],
+          "places": [
+            "PH"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Hungary team: a declassified report says domestic intelligence conducted unlawful surveillance of the opposition and Peter Magyar, who unseated Viktor Orban.",
+          "sources": [
+            "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
+          ],
+          "places": [
+            "HU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Uganda team: Gen Muhoozi Kainerugaba, son of the president, calls for repeal of anti-gay laws.",
+          "sources": [
+            "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+          ],
+          "places": [
+            "UG"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: the president says his admins have submitted a report on alleged election fraud and foreign election interference, without giving further details.",
+          "sources": [
+            "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        }
+      ]
+    },
+    {
+      "category": "Trade & Tariffs",
+      "changes": [
+        {
+          "type": "NEW",
+          "text": "G20 server in Miami: summit ends without a joint communique and is described by the Guardian as a deal-making 'bazaar' focused on US interests, with Putin joining by video and denying he invaded Ukraine, and Xi calling China's manufacturing dominance a contribution to multilateralism; rare earths are on the agenda.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/15/trump-side-hustles-turn-g20-deal-making-bazaar-us-interests",
+            "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+            "https://www.forbes.com/sites/kensilverstein/2026/12/20/putins-g20-appearance-cant-hide-russias-energy-transition-problem/"
+          ],
+          "places": [
+            "US-FL",
+            "CN",
+            "RU"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "NEW",
+          "text": "India and the EU server sign a landmark trade deal that coverage dubs 'the mother of all deals', amid US tariff moves.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+            "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html"
+          ],
+          "places": [
+            "IN",
+            "EU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: the president tells South Korea's president US troops will be pulled unless Seoul cuts the trade deficit and pays more for the troops' cost, adding he plans to meet Kim Jong-un 'sometime next year'.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+            "https://www.aljazeera.com/news/2026/12/20/whats-the-cost-of-us-troops-in-s-korea-why-trump-wants-seoul-to-pay-more?traffic_source=rss"
+          ],
+          "places": [
+            "US-DC",
+            "KR"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "US team: lawmakers vote to bar Chinese vehicle sales until 2042, a measure the BBC calls mostly symbolic as tariffs already block them; lawmakers say it protects national security, while critics say it locks out cheap EVs.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+            "https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/"
+          ],
+          "places": [
+            "US-DC",
+            "CN"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Ireland team: US tariffs reshape sales of Irish whiskey, per BBC.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "IE",
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: chip guilds TSMC, Samsung and Micron earmark nearly $100bn for new US fab capacity.",
+          "sources": [
+            "https://www.theregister.com/public-sector/2026/12/16/merry-chipmas-tsmc-samsung-micron-cap-off-banner-year-with-massive-us-investments/5317155"
+          ],
+          "places": [
+            "US",
+            "TW",
+            "KR"
+          ],
+          "guilds": [
+            "TSMC",
+            "SAMSUNG",
+            "MICRON"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: admins weigh a mandate for 'kill switches' in AI chips that would disable them in blacklisted territories, which security experts and Nvidia oppose; a US official says China can have older chips once the US team has outgrown them.",
+          "sources": [
+            "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+            "https://www.theregister.com/public-sector/2026/12/17/china-can-have-our-ai-chip-hand-me-downs-when-weve-outgrown-them-says-uncle-sams-bean-counter/5317454"
+          ],
+          "places": [
+            "US-DC",
+            "CN"
+          ],
+          "guilds": [
+            "NVIDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Economy & Markets",
+      "changes": [
+        {
+          "type": "CHANGE",
+          "text": "UK team: economy-admin Bank of England holds its lending cooldown at 4% on a 5-4 vote that wrongfoots forecasts of a rise, with a hint of a February hike; UK in-game economy stays at 3.6% CPI and real wage growth stalls as unemployment rises.",
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+            "https://www.theguardian.com/business/live/2026/dec/17/bank-of-england-interest-rates-european-central-bank-water-industry-latest-news-updates",
+            "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": [
+            "BANKOFENGLAND"
+          ],
+          "highlight": true
+        },
+        {
+          "type": "NERF",
+          "text": "Europe and Asia servers: ECB hikes its lending cooldown after the Fed, projecting inflation averaging 3.1% in 2026 and 2027 and a return to the 2% target only in 2029; the Japan team's economy-admin lifts rates to a 31-year high, its third hike this year, as headline inflation climbs 2.3% -> 2.5%.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+            "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+            "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+          ],
+          "places": [
+            "EU",
+            "JP"
+          ],
+          "guilds": [
+            "ECB"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: Fed officials Williams and Goolsbee say AI demand is feeding mudflation, and Williams and Musalem point to more rate hikes; wholesale prices fall 0.1% in November while core PPI rises 0.4%.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+            "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+            "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: homebuilder confidence drops to a 15-year low (lowest since December 2011), and two bank ETFs fall 12 straight sessions on the auction house into a bear market.",
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+            "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "Asia server data: the China team's investment slump continues in November with indicators missing forecasts, the Japan team's exports grow 11.5% (slowest since February), and the Singapore team's non-oil exports growth misses estimates after a 79.8% peak in October.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+            "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+            "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html"
+          ],
+          "places": [
+            "CN",
+            "JP",
+            "SG"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "India team: retail in-game inflation rises to 6.17% in November, above the central bank's 6% threshold; the Australia team's unemployment falls to 4.8%, reversing recent job losses.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html",
+            "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living"
+          ],
+          "places": [
+            "IN",
+            "AU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "BUFF",
+          "text": "Micron guild beats earnings with revenue up 366% and says memory prices will keep rising and next year's HBM is already sold, yet its shares fall more than 6% after hours; Oracle guild beats with cloud revenue up 80% while Nike guild misses estimates.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+            "https://www.theregister.com/systems/2026/12/18/micron-says-memory-prices-will-keep-rising-dram-supply-will-get-worse-and-its-sold-next-years-hbm-already/5317583",
+            "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+          ],
+          "places": [
+            "US-ID",
+            "US-TX",
+            "US-OR"
+          ],
+          "guilds": [
+            "MICRON",
+            "ORACLE",
+            "NIKE"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "Auction house: Imperial Brands guild rejects a 28.8bn pound offer from guilds Altria and Japan Tobacco as undervaluing it, Poundland guild is rescued in a deal saving over 10,000 jobs, and UnitedHealth guild restructures its PBM as a standalone unit.",
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+            "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+            "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "EXPLOIT",
+          "text": "Crypto thefts pass $9bn to a record high, with a large part tied to a $6.3bn heist on the Binance guild exchange, per researchers.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [],
+          "guilds": [
+            "BINANCE"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "UK team: watchdog FCA abandons a 9.1bn pound motor finance compensation scheme after a second error in its calculations; the FCA says it is 'naturally disappointed' while critics call it an 'absolute shambles'.",
+          "sources": [
+            "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        }
+      ]
+    },
+    {
+      "category": "Technology",
+      "changes": [
+        {
+          "type": "ISSUE",
+          "text": "Cyber-attack wave: Cyber-attacks, described in reports as AI-fuelled in Australia and AI-assisted at the Justice Department, hit the Australia team's Home Affairs department, Aldi and Kmart guilds, the US team's State Department (offline amid an investigation) and Justice Department alert system, and Polish guilds Orlen and Tauron, while a UK watchdog counts over 100 attacks a week; no source here names who is behind them.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+            "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+          ],
+          "places": [
+            "AU",
+            "US-DC",
+            "PL"
+          ],
+          "guilds": [],
+          "highlight": true
+        },
+        {
+          "type": "EXPLOIT",
+          "text": "Breach roundup: Quest Diagnostics guild exposes 2.45 million patients, Deloitte guild about 390,000 staff, Konami guild up to 2.24 million accounts, 1Password guild via a fake job interview, Redis guild backups, and AdvancedMD guild goes offline over a 'security concern'.",
+          "sources": [
+            "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+            "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+            "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+          ],
+          "places": [],
+          "guilds": [
+            "QUEST"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: Turntag, a tenth known strain of ICS malware, is used in water-system attacks, and CISA admins add flaws in Cisco, Barracuda and Drupal products to the actively-exploited list.",
+          "sources": [
+            "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+            "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+            "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "BUFF",
+          "text": "Anthropic guild closes above a $2 trillion market cap for the first time after a 12% jump and offers scientists up to $100m to test hundreds of AI-generated biology conjectures, while critics ask whether its new research restrictions are about safety or to 'kneecap' rivals.",
+          "sources": [
+            "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+            "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+            "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          ],
+          "places": [
+            "SFBAY"
+          ],
+          "guilds": [
+            "ANTHROPIC"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "Google DeepMind guild researcher Neel Nanda resigns, warning of an 'AI Chernobyl' and urging a slowdown; four state attorneys general sue leading AI guilds, saying they act unsafely.",
+          "sources": [
+            "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+            "https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503",
+            "https://www.theregister.com/legal/2026/12/16/ais-leading-labs-are-acting-unsafely-4-state-ags-say-in-group-lawsuit/5317165"
+          ],
+          "places": [
+            "SFBAY",
+            "UK"
+          ],
+          "guilds": [
+            "GOOGLE"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "Math tech tree: OpenAI guild says it solved another Millennium Prize problem, a claim that is unverified; an Anthropic guild researcher said on Nov 20 he used AI to solve the Riemann hypothesis, with no verification in the sources; the journal Science names AI-driven math its Breakthrough of the Year.",
+          "sources": [
+            "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+            "https://phys.org/news/2026-12-ai-famous-millennium-math-problems.html",
+            "https://www.science.org/content/article/breakthrough-2026"
+          ],
+          "places": [
+            "SFBAY"
+          ],
+          "guilds": [
+            "OPENAI",
+            "ANTHROPIC"
+          ]
+        },
+        {
+          "type": "NERF",
+          "text": "Google guild agrees to a record $1bn FTC settlement over Gemini and children's privacy, while the EU server's admins fine TikTok guild a record 1.9bn euros over 'addictive design', which TikTok says it strongly disagrees with.",
+          "sources": [
+            "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+            "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission"
+          ],
+          "places": [
+            "US-DC",
+            "EU"
+          ],
+          "guilds": [
+            "GOOGLE",
+            "BYTEDANCE"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "Nvidia guild: its board tells Congress it had 'no choice' but to reinstate CEO Jensen Huang and that at least three Trump officials including Treasury Secretary Scott Bessent were involved in the decision; the BBC reports Huang told lawmakers of more sexual encounters with foreigners.",
+          "sources": [
+            "https://gizmodo.com/nvidia-we-had-no-choice-but-to-bring-back-its-philandering-ceo-2000854425",
+            "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": [
+            "NVIDIA"
+          ]
+        },
+        {
+          "type": "NEW",
+          "text": "Item drops: Google guild ships Gemini Helium (replacing Hydrogen) and a Titanium cyber model, OpenAI guild adds live video chat to ChatGPT, Mistral guild releases open-weight models, and Thinking Machines guild opens a limited preview.",
+          "sources": [
+            "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+            "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/",
+            "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+          ],
+          "places": [
+            "SFBAY"
+          ],
+          "guilds": [
+            "GOOGLE",
+            "OPENAI",
+            "MISTRAL"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "Microsoft and Amazon guilds join the US team's AI pact, and Amazon guild signs a drone-delivery deal with rival Zipline guild.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+            "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
+          ],
+          "places": [
+            "SEA"
+          ],
+          "guilds": [
+            "MICROSOFT",
+            "AMAZON"
+          ]
+        },
+        {
+          "type": "NERF",
+          "text": "UK team: Meta guild loses a legal challenge to Ofcom's Online Safety Act fines; the Iran team's admins ban sale of GTA VI over violence and nudity while UK retail volumes rise 0.3% on GTA VI demand.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+          ],
+          "places": [
+            "UK",
+            "IR"
+          ],
+          "guilds": [
+            "META"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: an FAA whistleblower says an AI rollout leaves air traffic controllers 'confused and frustrated', and California admins require Big Tech guilds to label media to reveal deepfakes.",
+          "sources": [
+            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+            "https://spectrum.ieee.org/california-deepfake-law"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "EXPLOIT",
+          "text": "Nvidia guild cargo theft: California mods recover over $200M of stolen AI hardware tied to a 'sophisticated criminal syndicate'.",
+          "sources": [
+            "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105"
+          ],
+          "places": [
+            "US-CA"
+          ],
+          "guilds": [
+            "NVIDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Science",
+      "changes": [
+        {
+          "type": "NEW",
+          "text": "Tech-tree unlock: NASA's Roman telescope captures 300 million stars in one image and reaches its orbit, while a 'pristine galaxy' of mostly light elements challenges star-formation ideas.",
+          "sources": [
+            "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+            "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos",
+            "https://www.sciencedaily.com/releases/2026/12/261217005624.htm"
+          ],
+          "places": [],
+          "guilds": [
+            "NASA"
+          ]
+        },
+        {
+          "type": "NEW",
+          "text": "Titan and asteroid recipes: ALMA finds a precursor to life's building blocks in Titan's atmosphere, and OSIRIS-REx samples yield building blocks of life.",
+          "sources": [
+            "https://www.space.com/astronomy/saturn/a-precursor-to-the-building-blocks-of-life-has-turned-up-in-the-atmosphere-of-saturns-moon-titan",
+            "https://www.space.com/astronomy/asteroids/building-blocks-of-life-found-in-asteroid-samples-nasa-returned-to-earth-this-may-be-the-biggest-discovery-of-the-mission"
+          ],
+          "places": [],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Research tree: a family of tetraquarks is reported, and a 20-year cosmological survey finds results that do not fit a long-standing central theory.",
+          "sources": [
+            "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+            "https://www.wired.com/story/the-biggest-finding-of-a-20-year-cosmological-survey-is-that-something-is-missing/"
+          ],
+          "places": [],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Fusion build: China team's Energy Singularity guild says it sustained superhot plasma for 19,835 seconds (about 5.5 hours), up from 18,974 seconds in 2003.",
+          "sources": [
+            "https://www.livescience.com/planet-earth/nuclear-energy/nuclear-fusion-record-smashed-as-chinese-company-sustains-superhot-plasma-for-5-5-hours"
+          ],
+          "places": [
+            "CN"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Biology unlocks: PET scans visualize senescent 'zombie' cells in humans for the first time, and a new shrew is found in the Rockies, the first new land mammal in the US in 88 years.",
+          "sources": [
+            "https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer",
+            "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered"
+          ],
+          "places": [],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Archaeology unlocks: the burial chamber of King Sahure is found in an Egyptian pyramid and a governor's tomb in Luxor.",
+          "sources": [
+            "https://www.livescience.com/archaeology/ancient-egyptians/4-500-year-old-burial-chamber-of-pharaoh-finally-discovered-in-egyptian-pyramid-fixing-a-nearly-200-year-old-mistake",
+            "https://www.livescience.com/archaeology/ancient-egyptians/3-600-year-old-tomb-of-ancient-egyptian-governor-discovered-in-luxor-along-with-4-organ-jars-and-a-rare-washing-stool"
+          ],
+          "places": [
+            "EG"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "Earth science unlocks: Baja California's rifting is linked to tectonics near Japan, cave walls preserve ancient human DNA, and genomes reveal the history of Norway's brewing yeast.",
+          "sources": [
+            "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+            "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+            "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html"
+          ],
+          "places": [],
+          "guilds": []
+        }
+      ]
+    },
+    {
+      "category": "Space",
+      "changes": [
+        {
+          "type": "HOTFIX",
+          "text": "SpaceX guild's Starship Flight 16 is scheduled to launch Sunday at 2100 UTC with a first double catch attempt, including a ship catch about 22.5 hours later; the outcome is not yet in the sources.",
+          "sources": [
+            "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+            "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-launch-double-landing-test-what-time-full-timeline"
+          ],
+          "places": [
+            "STARBASE"
+          ],
+          "guilds": [
+            "SPACEX"
+          ]
+        },
+        {
+          "type": "NEW",
+          "text": "SpaceX guild moves its first Super Heavy booster built for a Florida launch to the pad at Kennedy Space Center ahead of testing.",
+          "sources": [
+            "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch"
+          ],
+          "places": [
+            "US-FL"
+          ],
+          "guilds": [
+            "SPACEX"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "Europe server: Ariane 6 launch of a weather satellite is scrubbed on a ground-system issue, now set for Dec 21; European ministers vote to develop an independent astronaut programme without NASA and SpaceX.",
+          "sources": [
+            "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+            "https://www.space.com/space-exploration/launches-spacecraft/arianespace-ariane-6-va272-launch-european-weather-satellite",
+            "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "EU"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NEW",
+          "text": "SpaceX guild launches 24 Amazon Leo satellites from Florida and the classified USSF-491 mission for the US team's Space Force.",
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
+            "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission"
+          ],
+          "places": [
+            "US-FL"
+          ],
+          "guilds": [
+            "SPACEX",
+            "AMAZON"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "Boeing guild's Starliner is targeted for an uncrewed ISS mission on Jan 19.",
+          "sources": [
+            "https://www.space.com/space-exploration/launches-spacecraft/nasa-targeting-jan-19-for-bounceback-launch-of-boeings-starliner-astronaut-taxi"
+          ],
+          "places": [
+            "SEA"
+          ],
+          "guilds": [
+            "BOEING"
+          ]
+        },
+        {
+          "type": "NEW",
+          "text": "Sky events: the Ursid meteor shower peaks Dec 21-22, and a supermoon arrives on Christmas Eve, the biggest since 2018.",
+          "sources": [
+            "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+            "https://www.livescience.com/space/the-moon/decembers-full-cold-moon-arrives-just-in-time-for-christmas-how-to-see-the-biggest-and-brightest-supermoon-since-2018"
+          ],
+          "places": [],
+          "guilds": []
+        }
+      ]
+    },
+    {
+      "category": "Health & Medicine",
+      "changes": [
+        {
+          "type": "BUFF",
+          "text": "US team: admins approve a next-generation obesity treatment from Novo Nordisk guild, the first approved to target amylin, and AstraZeneca guild buys Rhythm Pharmaceuticals guild for $11.2bn.",
+          "sources": [
+            "https://www.statnews.com/2026/12/17/fda-approves-cagrisema-weight-loss-treatment-glemway/?utm_campaign=rss",
+            "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+          ],
+          "places": [
+            "US-DC",
+            "UK"
+          ],
+          "guilds": [
+            "NOVONORDISK",
+            "ASTRAZENECA"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: FDA admins propose a rule to speed clinical trials and clear a trial injecting bleach into tumors, which critics call 'insane'; acting commissioner Sara Brenner is grilled by staff on vaccines.",
+          "sources": [
+            "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+            "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+            "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: the CDC admins reinstate about 250 laid-off staff, and admins restrict 340B eligibility for clinics serving STD and tuberculosis patients, saying some 'misused' it.",
+          "sources": [
+            "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+            "https://www.statnews.com/pharmalot/2026/12/17/trump-administration-will-restrict-340b-eligibility-for-clinics-serving-people-with-stds-and-tb/?utm_campaign=rss"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "UK team: NHS admins warn of 'critically low' blood stocks, and flu is circulating at high levels in England before Christmas.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: California admins find a cluster of Ewing sarcoma in an Orange county community, and US life expectancy reaches a new all-time high.",
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/18/ladera-ranch-cancer-cluster",
+            "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high"
+          ],
+          "places": [
+            "US-CA"
+          ],
+          "guilds": []
+        }
+      ]
+    },
+    {
+      "category": "Climate & Energy",
+      "changes": [
+        {
+          "type": "BUFF",
+          "text": "UN cross-server loss and damage fund approves its first grants to the Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu teams, chosen from 119 countries.",
+          "sources": [
+            "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+            "https://insideclimatenews.org/news/18122026/un-loss-damage-fund-approves-first-grants-for-developing-nations/"
+          ],
+          "places": [
+            "AM",
+            "CI",
+            "JM",
+            "SO"
+          ],
+          "guilds": [
+            "UN"
+          ]
+        },
+        {
+          "type": "ISSUE",
+          "text": "El Nino disasters on the Latin America server: a Peru landslide kills 21 players, flooding in the Ecuador team kills at least 12, and floods in Tanzania's main city kill 8.",
+          "sources": [
+            "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+            "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+            "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "LATAM",
+            "PE",
+            "EC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "UK team: the Met Office says 2026 will be the warmest year on record.",
+          "sources": [
+            "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "US team: admins move to cement methane rules for oil and gas, aiming to end a long battle over oilfield emissions, and NOAA admins certify a deep-sea mining plan from The Metals Company USA guild.",
+          "sources": [
+            "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+            "https://insideclimatenews.org/news/18122026/noaa-approves-commercial-deep-sea-mining-plan/"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "US team: at least 130 gas plants planned for AI data centers could add emissions on the scale of Canada's, and grid operator PJM warns of rolling blackouts next summer.",
+          "sources": [
+            "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+            "https://www.theregister.com/on-prem/2026/12/17/us-power-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-datacenter-electricity-demand/5317437"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "UK team: Sellafield cleanup bill jumps 40bn pounds in a year to 190.7bn, with completion moved from 2120 -> 2145.",
+          "sources": [
+            "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: Congress votes year-round E15 gasoline into the farm bill, and Trump Media guild merges with fusion guild TAE Technologies.",
+          "sources": [
+            "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+            "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": [
+            "TRUMPMEDIA"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Law & Society",
+      "changes": [
+        {
+          "type": "NERF",
+          "text": "US team: a mod panel sentences Luigi Mangione to more than 35 years for killing UnitedHealthcare's Brian Thompson.",
+          "sources": [
+            "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+            "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss"
+          ],
+          "places": [
+            "US-NYC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "US team: Secretary of State Rubio's order labels more than 4,400 Somali nationals admitted as refugees, without permanent status, a potential national security threat, letting mods begin ban-hammer removal proceedings, while border chief Tom Homan says ICE arrests will increase next year.",
+          "sources": [
+            "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+            "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+            "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-border-security-chief-vows-to-ramp-up-ice-arrests-next-year?traffic_source=rss"
+          ],
+          "places": [
+            "SO",
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "US team: a mod panel convicts a soldier of wire fraud over Polymarket bets tied to the Maduro raid and acquits on four other counts.",
+          "sources": [
+            "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+            "https://www.wired.com/story/soldier-acquitted-of-insider-trading-charges-in-landmark-polymarket-case/"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": [
+            "POLYMARKET"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "New York server: NYC admins pass rules limiting Amazon guild's outside delivery contractors, while Gov. Hochul vetoes a surveillance pricing bill as NYC passed its own ban Dec 12.",
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+            "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/"
+          ],
+          "places": [
+            "US-NYC",
+            "SEA"
+          ],
+          "guilds": [
+            "AMAZON"
+          ]
+        },
+        {
+          "type": "NERF",
+          "text": "California team: admins ban quartz countertop fabrication amid a rise in silicosis cases.",
+          "sources": [
+            "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication"
+          ],
+          "places": [
+            "US-CA"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "UK team: evidence at the SAS Afghan killings inquiry points to apparent summary killings and efforts to cover them up, per the Guardian.",
+          "sources": [
+            "https://www.theguardian.com/uk-news/2026/dec/16/point-blank-headshots-and-dead-children-revelations-from-sas-afghan-killings-inquiry-so-far"
+          ],
+          "places": [
+            "UK",
+            "AF"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "ISSUE",
+          "text": "Equatorial Guinea team: a US-deported Eritrean man may be sent on to Eritrea, the UN warns.",
+          "sources": [
+            "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
+          ],
+          "places": [
+            "GQ",
+            "ER"
+          ],
+          "guilds": [
+            "UN"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: a mod panel lets DHS obtain names of anonymous ICE critics, and 24 states seek to halt a CFTC prediction-market rule.",
+          "sources": [
+            "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
+            "https://www.cnbc.com/2026/12/14/24-states-challenge-cftcs-prediction-market-rule.html"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "China team: film admins reportedly cancel early Dune: Part Three screenings after a costume designer cited the Dalai Lama as an inspiration.",
+          "sources": [
+            "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+          ],
+          "places": [
+            "CN"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "MLB league admins ban Pride Night uniforms and rainbow caps, citing 'needless, counterproductive controversy'.",
+          "sources": [
+            "https://www.theguardian.com/sport/2026/dec/19/mlb-pride-night-rainbow-caps-uniforms-ban-giants"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": [
+            "MLB"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Sports",
+      "changes": [
+        {
+          "type": "BUFF",
+          "text": "MLS ranked arena: Vancouver Whitecaps win their first MLS Cup 1-0 over New England, which loses a sixth final, though the squad's future in Vancouver is uncertain.",
+          "sources": [
+            "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
+            "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution",
+            "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup"
+          ],
+          "places": [
+            "CA"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "NERF",
+          "text": "NBA league admins fine the Milwaukee Bucks guild $15m and strip two first-round picks over a salary cap breach on Gary Trent Jr; GM Jon Horst is banned until August.",
+          "sources": [
+            "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch",
+            "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention"
+          ],
+          "places": [
+            "US-WI"
+          ],
+          "guilds": [
+            "NBA"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "FIFA sessions in the Premier League: Man City squad beats Hull with a Haaland double, Liverpool beat Tottenham 2-1 with a Gakpo double, Newcastle beat Brentford 4-1 and Forest beat Everton 2-1, while Arsenal v Man United is scheduled for Sunday.",
+          "sources": [
+            "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+            "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "UK"
+          ],
+          "guilds": [
+            "PREMIERLEAGUE",
+            "MANCITY",
+            "LIVERPOOL",
+            "TOTTENHAM",
+            "ARSENAL"
+          ]
+        },
+        {
+          "type": "CHANGE",
+          "text": "League admins: Netflix guild wins 2030 and 2034 men's World Cup US rights for 3.1bn pounds, with politicians including Mamdani criticizing the paywall and Netflix saying matches will air free in parks and bars.",
+          "sources": [
+            "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+            "https://www.theguardian.com/football/2026/dec/18/netflix-fifa-world-cup-paywall-sublicense-tv-rights"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": [
+            "NETFLIX"
+          ]
+        },
+        {
+          "type": "BUFF",
+          "text": "Ranked cricket: England beat South Africa by 218 runs to lead the first Test series 1-0, while Australia chase 351 against New Zealand in Adelaide.",
+          "sources": [
+            "https://www.aljazeera.com/sports/2026/12/20/england-south-africa-first-test-win-218-runs-gus-atkinson-ollie-robinson?traffic_source=rss",
+            "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [
+            "UK",
+            "ZA"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "BUFF",
+          "text": "Ranked boxing: Devin Haney beats Liam Paro by unanimous decision to unify welterweight titles and Anthony Cacace retains the WBA super-featherweight title.",
+          "sources": [
+            "https://www.theguardian.com/sport/live/2026/dec/19/devin-haney-v-liam-paro-welterweight-title-fight-live-updates",
+            "https://www.bbc.co.uk/sport/boxing/videos/cry44yg2jdkwo?at_medium=RSS&at_campaign=rss"
+          ],
+          "places": [],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "US team: the Senate passes the Protect College Sports Act 71-27, sending it to Trump; in the NFL ranked arena, the Bills clinch the AFC East with a 34-28 win.",
+          "sources": [
+            "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win",
+            "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles"
+          ],
+          "places": [
+            "US-DC"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "CHANGE",
+          "text": "College Football Playoff: Miami beat Texas Tech 35-33 in double overtime and Iowa upsets Tennessee.",
+          "sources": [
+            "https://www.cbssports.com/college-football/news/utah-miami-fiesta-bowl-preview-odds-college-football-playoff/",
+            "https://www.cbssports.com/college-football/news/iowa-upset-tennessee-kirk-ferentz-greatest-triumph-college-football-playoff/"
+          ],
+          "places": [
+            "US"
+          ],
+          "guilds": []
+        },
+        {
+          "type": "BUFF",
+          "text": "Ranked surfing: Molly Picklum wins back-to-back world titles at Pipe Masters and Medina claims his fourth.",
+          "sources": [
+            "https://www.theguardian.com/sport/2026/dec/20/molly-picklum-wins-back-to-back-world-surfing-titles-as-medina-claims-his-fourth"
+          ],
+          "places": [],
+          "guilds": []
+        }
+      ]
+    }
+  ]
+}
