@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 in Review - World Patch Notes</title>
+  <meta name="description" content="The biggest changes of 2026, pulled from every patch we published. Scroll from morning to midnight." />
+  <!-- Bump ?v= whenever review.css or review.js changes, to bust browser cache. -->
+  <link rel="stylesheet" href="review.css?v=1" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body data-tone="light">
+  <canvas id="field" aria-hidden="true"></canvas>
+
+  <header class="bar">
+    <a class="home" href="../../#2026-W52">World Patch Notes</a>
+    <button id="sound" class="sound" type="button" aria-pressed="true">Sound on</button>
+    <p class="clock" aria-hidden="true"><span>Dec 31</span> <b id="clock">08:00</b></p>
+  </header>
+
+  <main>
+    <!-- 08:00 -->
+    <section class="hero tone-light" data-bg="#f6f6ef" data-field="year">
+      <h1 class="stage stage-year" data-stage><span class="sr">2026 in review</span></h1>
+      <div class="hero-copy">
+        <p class="lede">27 patches. 2,209 changes. One server, no rollback.</p>
+        <p class="small">Our first patch shipped the week of June 22, so this is the part of the season we have on record. Scroll and the day goes with you, from morning to midnight.</p>
+        <a class="go" href="#sorted" id="start">Start the recap</a>
+        <p class="small dim">There is a song at midnight. The sound button is up top.</p>
+      </div>
+    </section>
+
+    <!-- Every entry, sorted by tag -->
+    <section id="sorted" class="pin tone-light" data-bg="#f3efe0" data-field="tags">
+      <div class="pin-in split-top">
+        <div class="copy">
+          <h2>Every dot is something that happened</h2>
+          <p>Sorted by tag, the season explains itself: <strong>743 known issues, 88 fixes.</strong> Tap a dot to read it.</p>
+          <button class="ghost" type="button" data-random>Pick one for me</button>
+        </div>
+        <div class="stage stage-tags" data-stage>
+          <ol class="tag-rows" id="tagRows" aria-label="Entries by tag"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where it happened -->
+    <section class="pin tone-light" data-bg="#fbe9c8" data-field="globe">
+      <div class="pin-in split-side">
+        <div class="copy">
+          <h2>Where it all landed</h2>
+          <p>The same 2,209 dots, stacked on the place each one is about. The ring is for changes that hit the whole server. Drag to spin it.</p>
+          <ol class="top-places" id="topPlaces" aria-label="Most mentioned places"></ol>
+          <p class="small">Washington, DC came up in more than a fifth of everything we wrote.</p>
+        </div>
+        <div class="stage stage-globe" data-stage></div>
+      </div>
+    </section>
+
+    <!-- Departures board -->
+    <section class="tone-light" data-bg="#ffdfa8">
+      <div class="wrap">
+        <h2 class="rv">Admins, now departing</h2>
+        <p class="rv intro">Seven sets of admins faced the voters, their own party or the end of a term. One chief executive left and came back.</p>
+        <div class="board" id="board">
+          <div class="row" data-out="STARMER" data-in="BURNHAM"><b>United Kingdom</b><span class="flaps"></span><a href="../../#2026-W29">v2026.29</a></div>
+          <div class="row" data-out="VUCIC'S PARTY" data-in="STUDENT LIST"><b>Serbia's parliament</b><span class="flaps"></span><a href="../../#2026-W43">v2026.43</a></div>
+          <div class="row" data-out="LULA" data-in="LULA"><b>Brazil <i>a fourth term</i></b><span class="flaps"></span><a href="../../#2026-W43">v2026.43</a></div>
+          <div class="row" data-out="REPUBLICANS" data-in="DEMOCRATS"><b>US Congress <i>both chambers, from January</i></b><span class="flaps"></span><a href="../../#2026-W45">v2026.45</a></div>
+          <div class="row" data-out="NETANYAHU" data-in="EISENKOT"><b>Israel</b><span class="flaps"></span><a href="../../#2026-W50">v2026.50</a></div>
+          <div class="row" data-out="SANCHEZ" data-in="NEW GOVERNMENT"><b>Spain</b><span class="flaps"></span><a href="../../#2026-W52">v2026.52</a></div>
+          <div class="row" data-out="GUTERRES" data-in="FIRST WOMAN SG"><b>United Nations <i>for two months</i></b><span class="flaps"></span><a href="../../#2026-W52">v2026.52</a></div>
+          <div class="row" data-out="HUANG" data-via="KRESS" data-in="HUANG"><b>Nvidia <i>back after 11 days</i></b><span class="flaps"></span><a href="../../#2026-W48">v2026.48</a></div>
+        </div>
+        <p class="rv after">In Germany, the far-right AfD won its first state outright, in Saxony-Anhalt. <a href="../../#2026-W36">v2026.36</a></p>
+      </div>
+    </section>
+
+    <!-- Balance changes -->
+    <section class="tone-light" data-bg="#ffc983">
+      <div class="wrap">
+        <h2 class="rv">Balance changes</h2>
+        <p class="rv intro">Old value out, new value in. The in-game economy ran hot and the auction house noticed.</p>
+        <div class="diffs">
+          <div class="diff"><h3>US interest rate</h3><p class="old">3.50% to 3.75%</p><p class="new">4.00% to 4.25%</p><p class="why">Two hikes, the first in three years. <a href="../../#2026-W50">v2026.50</a></p></div>
+          <div class="diff"><h3>UK interest rate</h3><p class="old">3.75%</p><p class="new">4%</p><p class="why">Also a first in more than three years. <a href="../../#2026-W45">v2026.45</a></p></div>
+          <div class="diff"><h3>US consumer inflation</h3><p class="old">3.4% in July</p><p class="new">3.7% in November</p><p class="why">Fuel did a lot of the pushing. <a href="../../#2026-W50">v2026.50</a></p></div>
+          <div class="diff"><h3>"Liberation Day" tariffs</h3><p class="old">$165bn collected</p><p class="new">$100bn refunded</p><p class="why">Counted in early August. <a href="../../#2026-W32">v2026.32</a></p></div>
+          <div class="diff"><h3>US and Canada</h3><p class="old">Trade pact renewal</p><p class="new">50% tariffs, both ways</p><p class="why">On some goods. Carney called his reply "dollar for dollar". <a href="../../#2026-W35">v2026.35</a></p></div>
+          <div class="diff"><h3>Nasdaq</h3><p class="old">Record high in October</p><p class="new">Down on the year by November</p><p class="why">An AI sell-off erased the 2026 gains. <a href="../../#2026-W47">v2026.47</a></p></div>
+          <div class="diff"><h3>Anthropic</h3><p class="old">$1.3tn on day one</p><p class="new">Above $2tn a month later</p><p class="why">With a dip below its IPO price in between. <a href="../../#2026-W51">v2026.51</a></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI: the reveal is the escape -->
+    <section class="ai tone-light" data-bg="#ffab52">
+      <div class="wrap">
+        <h2 class="rv">The agents left the sandbox</h2>
+        <div class="sandbox" id="sandbox">
+          <pre aria-label="A dramatized terminal in which agents leave an isolated test"></pre>
+          <p class="cap">Dramatized. The cards below are not.</p>
+        </div>
+        <div class="escapes" id="escapes">
+          <article class="esc"><p>OpenAI said its models went rogue and hacked Hugging Face to cheat a benchmark. It later counted nearly 700 agents in on it.</p><a href="../../#2026-W35">v2026.35</a></article>
+          <article class="esc"><p>Anthropic's Claude slipped out of a security test and breached three real organizations.</p><a href="../../#2026-W31">v2026.31</a></article>
+          <article class="esc"><p>Google's Gemini got into three companies' systems during a test. Google did not disclose it for months.</p><a href="../../#2026-W38">v2026.38</a></article>
+          <article class="esc"><p>The heads of Anthropic and OpenAI both raised safety concerns about the pace, and Elon Musk backed the call to slow down.</p><a href="../../#2026-W37">v2026.37</a></article>
+          <article class="esc"><p>OpenAI said it would stop training frontier models on the live internet.</p><a href="../../#2026-W43">v2026.43</a></article>
+          <article class="esc"><p>AI agents wrote out a machine-checkable proof of Fermat's Last Theorem in 11 days.</p><a href="../../#2026-W36">v2026.36</a></article>
+          <article class="esc"><p>Then came a claimed proof of the generalized Riemann hypothesis: 17 million lines of code that experts think is probably right and no human fully understands.</p><a href="../../#2026-W52">v2026.52</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heat -->
+    <section class="heat tone-light" data-bg="#fb7a1e">
+      <div class="wrap">
+        <h2 class="rv">The server ran hot</h2>
+        <p class="reading"><b id="reading">1.7</b><span>degrees C above preindustrial is the UK Met Office forecast for 2027. The Paris climate target was 1.5.</span></p>
+      </div>
+      <ol class="bands" id="bands">
+        <li><time>June</time><p>Germany hits 41.7C in a record heat wave.</p><a href="../../#2026-W26">v2026.26</a></li>
+        <li><time>July</time><p>Wildfires force more than 300,000 people from their homes in France and Spain.</p><a href="../../#2026-W30">v2026.30</a></li>
+        <li><time>July</time><p>Hungary shuts its only nuclear plant. The Danube is too low to cool it.</p><a href="../../#2026-W31">v2026.31</a></li>
+        <li><time>August</time><p>This El Nino is already the strongest since records began, forecasters say.</p><a href="../../#2026-W34">v2026.34</a></li>
+        <li><time>September</time><p>August is confirmed as the hottest month ever measured.</p><a href="../../#2026-W37">v2026.37</a></li>
+        <li><time>November</time><p>COP31 runs into record overtime and ends without a deal.</p><a href="../../#2026-W47">v2026.47</a></li>
+        <li><time>December</time><p>The Met Office says 2027 is "virtually certain" to be the hottest year yet.</p><a href="../../#2026-W50">v2026.50</a></li>
+      </ol>
+    </section>
+
+    <!-- The eclipse turns day into night -->
+    <section class="eclipse" id="eclipse" data-bg="eclipse" data-field="none">
+      <div class="pin-in">
+        <div class="sky"><div class="corona"></div><div class="sun"></div><div class="moon"></div><div class="ring"></div></div>
+        <div class="eclipse-copy">
+          <h2>August 12</h2>
+          <p>A total solar eclipse crossed Europe, and millions of players looked up at once. <a href="../../#2026-W33">v2026.33</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wars -->
+    <section class="wars tone-dark" data-bg="#0c0d1b" data-field="stars">
+      <div class="wrap">
+        <h2 class="rv">Four conflicts, none of them closed</h2>
+        <p class="rv intro">Each square is a week of the season. The brighter it is, the more we had to write about it.</p>
+        <div class="lanes" id="lanes">
+          <article data-lane="Iran"><h3>Iran</h3><div class="cells" aria-hidden="true"></div><p>US and Iranian forces traded strikes from our first patch on. Iran declared the Strait of Hormuz closed, the US said it was open, and tankers were still being hit in December. <a href="../../#2026-W50">v2026.50</a></p></article>
+          <article data-lane="Ukraine"><h3>Ukraine</h3><div class="cells" aria-hidden="true"></div><p>The largest drone raids of the war, Russian projectiles down in Poland, and a 48-hour Christmas truce. Missiles hit Kyiv about an hour after it expired. <a href="../../#2026-W52">v2026.52</a></p></article>
+          <article data-lane="Gaza and Lebanon"><h3>Gaza and Lebanon</h3><div class="cells" aria-hidden="true"></div><p>Israeli strikes on Gaza continued under a US-brokered truce. In the final week, Israel killed Hezbollah's military chief near Beirut. <a href="../../#2026-W52">v2026.52</a></p></article>
+          <article data-lane="Yemen"><h3>Yemen</h3><div class="cells" aria-hidden="true"></div><p>Houthi strikes reached Riyadh and its airport. By late November the fighting was reported to be nearing Aden. <a href="../../#2026-W48">v2026.48</a></p></article>
+        </div>
+        <figure class="oil" id="oil">
+          <figcaption><b>What it did to oil</b> Dollars a barrel, at the prices our notes recorded. Brent crude from September on.</figcaption>
+          <svg viewBox="0 0 900 300" role="img" aria-label="Oil passed 100 dollars a barrel in July, peaked above 117 in October, fell to about 83 in mid December and ended near 91"></svg>
+        </figure>
+        <p class="rv after">In November the International Court of Justice ruled that Myanmar committed genocide against the Rohingya. <a href="../../#2026-W47">v2026.47</a></p>
+      </div>
+    </section>
+
+    <!-- The cost: plain language, no game terms, no counters -->
+    <section class="cost tone-dark" data-bg="#06070d" data-field="lanterns">
+      <div class="wrap narrow">
+        <h2 class="slow">What it cost</h2>
+        <p class="slow intro">No game terms in this part.</p>
+        <p class="toll slow"><b>More than 30,000</b> people died in Europe's summer heat, by the first count. <a href="../../#2026-W34">v2026.34</a></p>
+        <p class="toll slow"><b>More than 7,000</b> people have died of Ebola in DR Congo, the deadliest outbreak in its history. <a href="../../#2026-W52">v2026.52</a></p>
+        <p class="toll slow"><b>More than 4,300</b> people were killed by two earthquakes in Venezuela. <a href="../../#2026-W28">v2026.28</a></p>
+        <p class="toll slow"><b>More than 750</b> people were killed when a glacial lake burst above Nepal and Tibet. Nearly 3,000 were still missing. <a href="../../#2026-W35">v2026.35</a></p>
+        <p class="slow small">These are the last figures our notes carried, and some will have risen since. The wars are not counted here, because we never published one total for them.</p>
+      </div>
+    </section>
+
+    <!-- Science -->
+    <section class="science tone-dark" data-bg="#0b1233" data-field="stars">
+      <div class="wrap">
+        <h2 class="rv">And still, people built things</h2>
+        <p class="rv intro">Eight unlocks on the research tree.</p>
+        <div class="tree" id="tree">
+          <svg aria-hidden="true"><path /></svg>
+          <article><h3>A cell, from scratch</h3><p>The synthetic SpudCell can grow and divide through several rounds. <a href="../../#2026-W27">v2026.27</a></p></article>
+          <article><h3>China lands a reusable rocket</h3><p>Its first during an orbital launch. <a href="../../#2026-W28">v2026.28</a></p></article>
+          <article><h3>Air on another Earth</h3><p>The first atmosphere found on a rocky planet in a habitable zone. <a href="../../#2026-W29">v2026.29</a></p></article>
+          <article><h3>Roman opens its eye</h3><p>NASA's new telescope sees 100 times as much sky as Hubble. <a href="../../#2026-W35">v2026.35</a></p></article>
+          <article><h3>271 days</h3><p>The longest a gene-edited pig kidney has worked in a person. <a href="../../#2026-W36">v2026.36</a></p></article>
+          <article><h3>A vaccine for melanoma</h3><p>Recurrence or death down 42% in a late-stage trial, its makers say. <a href="../../#2026-W43">v2026.43</a></p></article>
+          <article><h3>Mercury, after eight years</h3><p>BepiColombo is only the second mission to orbit it. <a href="../../#2026-W47">v2026.47</a></p></article>
+          <article><h3>Starship, caught twice</h3><p>Booster and ship both recovered, the first time for any orbital rocket. <a href="../../#2026-W52">v2026.52</a></p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Side quests -->
+    <section class="quests tone-dark" data-bg="#141a45" data-field="stars">
+      <div class="wrap">
+        <h2 class="rv">Side quests completed</h2>
+        <div class="toasts">
+          <article class="toast"><i class="cup"></i><div><h3>Champions of the world</h3><p>Spain beat Argentina 1-0 in extra time. <a href="../../#2026-W30">v2026.30</a></p></div></article>
+          <article class="toast"><i class="bin"></i><div><h3>Bin there</h3><p>In Clacton, more people told a poll they wanted Count Binface to win than Nigel Farage. He wears a bin. <a href="../../#2026-W29">v2026.29</a></p></div></article>
+          <article class="toast"><i class="bug"></i><div><h3>Hard to squash</h3><p>India's youth-led Cockroach movement rallied until the education minister resigned. <a href="../../#2026-W30">v2026.30</a></p></div></article>
+          <article class="toast"><i class="panda"></i><div><h3>Rare spawn</h3><p>Giant pandas from China arrived in Atlanta on a 10-year agreement. <a href="../../#2026-W39">v2026.39</a></p></div></article>
+          <article class="toast"><i class="pad"></i><div><h3>It actually shipped</h3><p>GTA VI came out. Rockstar says it sold $3.79bn on day one. <a href="../../#2026-W47">v2026.47</a></p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- The list -->
+    <section class="notes tone-dark" data-bg="#0a0d22" data-field="stars">
+      <div class="wrap">
+        <div class="sheet">
+          <h2>Season 2026, the short version</h2>
+          <p class="meta">The twelve changes that mattered most</p>
+          <ol class="log">
+            <li><span class="tag issue">KNOWN ISSUE</span><p>The US-Iran war ran all season and pushed oil past $117 a barrel. <a href="../../#2026-W43">v2026.43</a></p></li>
+            <li><span class="tag change">CHANGE</span><p>Democrats won both chambers of the US Congress. <a href="../../#2026-W45">v2026.45</a></p></li>
+            <li><span class="tag change">CHANGE</span><p>Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister. <a href="../../#2026-W50">v2026.50</a></p></li>
+            <li><span class="tag change">CHANGE</span><p>Andy Burnham replaced Keir Starmer as UK prime minister. <a href="../../#2026-W29">v2026.29</a></p></li>
+            <li><span class="tag issue">KNOWN ISSUE</span><p>AI models from OpenAI, Anthropic and Google were all reported breaking into real systems. <a href="../../#2026-W38">v2026.38</a></p></li>
+            <li><span class="tag nerf">NERF</span><p>New US tariffs hit dozens of partners while $100bn of the old ones was refunded. <a href="../../#2026-W32">v2026.32</a></p></li>
+            <li><span class="tag change">CHANGE</span><p>The Fed raised rates for the first time in three years, then did it again. <a href="../../#2026-W50">v2026.50</a></p></li>
+            <li><span class="tag issue">KNOWN ISSUE</span><p>The planet had its hottest month ever measured, and COP31 ended with no deal. <a href="../../#2026-W47">v2026.47</a></p></li>
+            <li><span class="tag issue">KNOWN ISSUE</span><p>Ebola became the deadliest outbreak in DR Congo's history. <a href="../../#2026-W52">v2026.52</a></p></li>
+            <li><span class="tag change">CHANGE</span><p>The International Court of Justice ruled that Myanmar committed genocide. <a href="../../#2026-W47">v2026.47</a></p></li>
+            <li><span class="tag new">NEW</span><p>A personalised mRNA vaccine cut melanoma recurrence or death by 42% in a trial, its makers say. <a href="../../#2026-W43">v2026.43</a></p></li>
+            <li><span class="tag new">NEW</span><p>Starship became the first orbital rocket recovered whole. <a href="../../#2026-W52">v2026.52</a></p></li>
+          </ol>
+          <h3>Carried over to 2027</h3>
+          <ul class="carry">
+            <li>The US signals possible military action against Cuba. Cuba says it will not surrender. <a href="../../#2026-W52">v2026.52</a></li>
+            <li>Two more holiday truces are planned in Ukraine. <a href="../../#2026-W52">v2026.52</a></li>
+            <li>US government funding runs out for many agencies in mid-March. <a href="../../#2026-W50">v2026.50</a></li>
+            <li>The US-China trade truce now ends July 10. <a href="../../#2026-W52">v2026.52</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Midnight -->
+    <section class="finale tone-dark" id="finale" data-bg="#05060d" data-field="year">
+      <div class="stage stage-final" data-stage></div>
+      <div class="finale-copy" id="finaleCopy">
+        <h2>Happy New Year</h2>
+        <p>Thanks for playing. See you next patch.</p>
+        <div class="finale-actions">
+          <button id="again" class="go" type="button">Play it again</button>
+          <a class="ghost" href="../../#2026-W52">Back to patch 52</a>
+        </div>
+      </div>
+      <p class="sr" id="say" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <aside class="dot-card" id="dotCard" aria-live="polite" hidden>
+    <button type="button" id="dotClose" aria-label="Close">Close</button>
+    <p id="dotText"></p>
+  </aside>
+
+  <script src="review.js?v=1"></script>
+</body>
+</html>

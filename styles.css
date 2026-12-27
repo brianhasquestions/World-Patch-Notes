@@ -206,6 +206,35 @@ ul.patch-summary li::before {
   font-weight: 700;
 }
 
+/* Year in Review button, shown on the last week of a season only. */
+.year-review {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 16px 0 4px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #ff6600, #b8322a 42%, #1a1c45 78%, #0a0d22);
+  color: #fff;
+  overflow: hidden;
+}
+.year-review:hover { text-decoration: none; }
+.year-review:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.yr-dots { display: grid; grid-template-columns: repeat(3, 9px); gap: 4px; flex: 0 0 auto; }
+.yr-dots i {
+  width: 9px;
+  height: 9px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.55);
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.year-review:hover .yr-dots i:nth-child(3n+1) { transform: translate(-5px, 4px) rotate(-40deg); }
+.year-review:hover .yr-dots i:nth-child(3n+2) { transform: translateY(-7px) rotate(90deg); }
+.year-review:hover .yr-dots i:nth-child(3n) { transform: translate(5px, 3px) rotate(50deg); }
+.yr-text { flex: 1; font-size: 13px; line-height: 1.4; }
+.yr-text strong { display: block; font-size: 18px; letter-spacing: -0.01em; }
+.yr-go { padding: 6px 16px; border-radius: 999px; background: #fff; color: #0a0d22; font-weight: 700; font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { .yr-dots i { transition: none; } }
+
 .section { margin-top: 28px; }
 .section h2 {
   font-size: 17px;

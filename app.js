@@ -13,6 +13,11 @@ const TAG_STYLES = {
   EXPLOIT:    { cls: "tag-exploit",    label: "EXPLOIT" },
 };
 
+// Weeks that open a Year in Review page. The button shows on these weeks only.
+const YEAR_REVIEWS = {
+  "2026-W52": { year: "2026", href: "review/2026/" },
+};
+
 const els = {
   weekList: document.getElementById("weekList"),
   content: document.getElementById("content"),
@@ -90,6 +95,16 @@ function renderChange(change) {
     `</div>`;
 }
 
+function renderReviewButton(id) {
+  const review = YEAR_REVIEWS[id];
+  if (!review) return "";
+  const dots = Object.values(TAG_STYLES).map((t) => `<i class="${t.cls}"></i>`).join("");
+  return `<a class="year-review" href="${review.href}">` +
+    `<span class="yr-dots" aria-hidden="true">${dots}</span>` +
+    `<span class="yr-text"><strong>${review.year} in review</strong>The whole season, morning to midnight</span>` +
+    `<span class="yr-go">Play</span></a>`;
+}
+
 function renderRelease(week) {
   const sections = (week.sections || []).map((s) => (
     `<section class="section">` +
@@ -127,6 +142,7 @@ function renderRelease(week) {
         `<span class="ver">${escapeHTML(week.version || "")}</span>` +
         (week.released ? ` · released ${escapeHTML(week.released)}` : "") +
       `</div>` +
+      renderReviewButton(week.id) +
       summaryHTML +
       (week.note ? `<p class="release-note">${escapeHTML(week.note)}</p>` : "") +
     `</div>` +
