@@ -25,6 +25,8 @@ No server, no database, no API keys - just static files and `git push`.
 | `index.html`, `styles.css`, `app.js` | The static site (loads JSON, renders releases) |
 | `data/index.json` | Sidebar manifest - list of published weeks |
 | `data/weeks/<id>.json` | One release per week (the patch notes) |
+| `review/<year>/` | Year in Review page, opened by a button on the last week of the season |
+| `scripts/build_review.js` | Builds `review/<year>/data.json` from the week files |
 | `data/raw/<id>.json` | Fetched headlines (gitignored, intermediate) |
 | `scripts/fetch_news.py` | Zero-dependency RSS fetcher |
 | `scripts/feeds.txt` | RSS feed list - edit to curate sources |
